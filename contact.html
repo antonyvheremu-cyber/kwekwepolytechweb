@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Kwekwe Polytechnic</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <img src="images/logo.jpg" alt="Kwekwe Polytechnic Logo" />
+    <h1>KWEKWE POLYTECHNIC</h1>
+    <h2>Excellence Through Technology</h2>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="contact-box">
+      <h3>Get in Touch</h3>
+      <p><strong>Address:</strong> 1 Railway Avenue, Kwekwe, Zimbabwe</p>
+      <p><strong>Phone:</strong> +263 55 252299 / +263 55 252303</p>
+      <p><strong>Email:</strong> <a href="mailto:info@kwekwepoly.ac.zw">info@kwekwepoly.ac.zw</a></p>
+      <p><strong>Office Hours:</strong> Monday to Friday, 8:00 AM – 4:30 PM</p>
+    </div>
+
+    <section class="about-campus contact-box">
+      <h3>About Our Campus</h3>
+      <p>
+        Kwekwe Polytechnic is one of Zimbabwe’s leading tertiary institutions, 
+        offering hands-on education in Engineering, Applied Sciences, Commerce, 
+        and Information Technology. Our vision is to develop competent graduates 
+        who drive innovation and industrial growth.
+      </p>
+    </section>
+
+    <section class="contact-form contact-box">
+      <h3>Send Us a Message</h3>
+      <form action="#" method="post">
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required style="width:100%;padding:8px;margin:6px 0;border:1px solid #ccc;border-radius:5px;"><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required style="width:100%;padding:8px;margin:6px 0;border:1px solid #ccc;border-radius:5px;"><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" required style="width:100%;padding:8px;margin:6px 0;border:1px solid #ccc;border-radius:5px;"></textarea><br>
+
+        <button type="submit" style="background-color:#002855;color:white;border:none;padding:10px 20px;border-radius:5px;cursor:pointer;">Submit</button>
+      </form>
+    </section>
+
+    <section class="map contact-box">
+      <h3>Find Us Here</h3>
+      <iframe
+        src="https://www.google.com/maps?q=Kwekwe+Polytechnic,+Kwekwe,+Zimbabwe&output=embed"
+        width="100%"
+        height="300"
+        style="border:0;border-radius:10px;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Kwekwe Polytechnic | All Rights Reserved</p>
+    <p>Designed with ❤️ by the IT Department</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,344 @@
+/* =======================
+   GLOBAL RESET & BASE
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #222;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  /* =======================
+     HEADER
+  ======================= */
+  header {
+    background-color: #002855;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    animation: fadeDown 1.2s ease;
+  }
+  
+  header img {
+    width: 120px;
+    height: auto;
+    margin: 10px 0;
+    animation: floatLogo 4s ease-in-out infinite;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  
+  header p, 
+  header h2 {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-top: 0.5rem;
+  }
+  
+  /* =======================
+     NAVIGATION
+  ======================= */
+  nav {
+    margin-top: 1rem;
+    animation: fadeIn 1.8s ease;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 20px;
+    padding: 0;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3s ease;
+  }
+  
+  nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background-color: #ffcc00;
+    transition: width 0.3s ease;
+  }
+  
+  nav ul li a:hover {
+    color: #ffcc00;
+  }
+  
+  nav ul li a:hover::after {
+    width: 100%;
+  }
+  
+  /* =======================
+     MAIN CONTENT
+  ======================= */
+  main {
+    flex: 1;
+    padding: 3rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    animation: fadeUp 1.5s ease;
+  }
+  
+  main h2 {
+    color: #002855;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  main p {
+    font-size: 1rem;
+    max-width: 800px;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* =======================
+     HOME PAGE SECTIONS
+  ======================= */
+  section {
+    background-color: #fff;
+    width: 90%;
+    max-width: 700px;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #ffcc00;
+    margin-bottom: 1.8rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideUp 1.3s ease;
+  }
+  
+  section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  section h3 {
+    color: #002855;
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+    border-bottom: 2px solid #ffcc00;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+  
+  /* =======================
+     CONTACT BOX STYLE
+  ======================= */
+  .contact-box {
+    background-color: #fff;
+    width: 90%;
+    max-width: 500px;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #ffcc00;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideUp 1.3s ease;
+  }
+  
+  .contact-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .contact-box h3 {
+    color: #002855;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #ffcc00;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+  
+  .contact-box p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-box strong {
+    color: #002855;
+  }
+  
+  /* =======================
+     FORMS
+  ======================= */
+  form label {
+    font-weight: 600;
+    color: #002855;
+  }
+  
+  form input, form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: "Poppins", sans-serif;
+    font-size: 0.95rem;
+    resize: none;
+  }
+  
+  form button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 10px 25px;
+    background-color: #002855;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  form button:hover {
+    background-color: #ffcc00;
+    color: #002855;
+  }
+  
+  /* =======================
+     BUTTON STYLE
+  ======================= */
+  .btn {
+    display: inline-block;
+    margin-top: 1.2rem;
+    padding: 10px 25px;
+    background-color: #ffcc00;
+    color: #002855;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: #002855;
+    color: white;
+    transform: scale(1.05);
+  }
+  
+  /* =======================
+     FOOTER
+  ======================= */
+  footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #002855;
+    color: white;
+    font-size: 0.9rem;
+    margin-top: auto;
+    animation: fadeUp 2s ease;
+  }
+ 
+  @keyframes fadeDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes floatLogo {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  
+  @keyframes slideUp {
+    0% {
+      transform: translateY(40px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  
+  .connect-box {
+    background-color: #fff;
+    border-left: 5px solid #ffcc00;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 1.5rem;
+    width: 90%;
+    max-width: 300px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideUp 1.3s ease;
+  }
+  
+  .connect-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .connect-box h4 {
+    color: #002855;
+    margin-bottom: 0.8rem;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #ffcc00;
+    display: inline-block;
+    padding-bottom: 4px;
+  }
+  
+  .connect-box a {
+    color: #002855;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  
+  .connect-box a:hover {
+    color: #ffcc00;
+  }
+  
+  
